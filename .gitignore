@@ -34,3 +34,8 @@ build/
 
 ### Mac ###
 .DS_Store
+
+### SSL Keystore ###
+*.p12
+*.jks
+keystore.p12
